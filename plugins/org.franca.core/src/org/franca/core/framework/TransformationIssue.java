@@ -5,7 +5,7 @@ import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EStructuralFeature;
 
 /**
- * This class decribes an issue that occurred during a model transformation 
+ * This class describes an issue that occurred during a model transformation 
  * to/from Franca. It contains all data necessary to analyse the issue after
  * the transformation has been executed.
  * 

@@ -16,7 +16,7 @@ import org.franca.core.franca.FTransition;
  * result as a boolean 'valid' flag and the last known set of trace groups. In
  * case of an invalid trace: <br/>
  * - the traceElementIndex indicates the position where the mismatch against the
- * contract occurred <br/>
+* contract occurred <br/>
  * - the expected {@link Set} contains those {@link FTransition}s which may have
  * occurred at traceElementIndex if the trace would have been a valid one
  * 
